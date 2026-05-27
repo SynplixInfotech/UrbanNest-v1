@@ -1,0 +1,305 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>The Urban Nest | Boutique Real Estate Dubai</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container": "#f4ede7",
+                        "secondary": "#5f5e5e",
+                        "surface-bright": "#fff8f3",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#ffddaf",
+                        "tertiary-fixed-dim": "#b8c7e6",
+                        "surface-tint": "#735a34",
+                        "bronze-light": "#B59D77",
+                        "on-secondary-container": "#636262",
+                        "on-tertiary-fixed": "#0b1c33",
+                        "tertiary-container": "#667590",
+                        "secondary-container": "#e2dfde",
+                        "on-primary-container": "#fffbff",
+                        "off-white": "#F9F9F7",
+                        "on-tertiary-container": "#fefcff",
+                        "on-primary-fixed": "#281800",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#e2c193",
+                        "sand-grey": "#E2E2DE",
+                        "secondary-fixed": "#e5e2e1",
+                        "surface-container-high": "#eee7e1",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#d1c5b7",
+                        "tertiary-fixed": "#d6e3ff",
+                        "on-surface": "#1e1b18",
+                        "on-tertiary-fixed-variant": "#384760",
+                        "background": "#fff8f3",
+                        "primary-container": "#8b7048",
+                        "on-surface-variant": "#4e453b",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface": "#fff8f3",
+                        "bronze-dark": "#705B3D",
+                        "on-primary-fixed-variant": "#59431f",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-background": "#1e1b18",
+                        "on-primary": "#ffffff",
+                        "outline": "#7f766a",
+                        "on-secondary-fixed-variant": "#474746",
+                        "primary-fixed-dim": "#e2c193",
+                        "surface-variant": "#e8e1dc",
+                        "tertiary": "#4e5c77",
+                        "inverse-on-surface": "#f7efea",
+                        "surface-container-highest": "#e8e1dc",
+                        "surface-container-low": "#faf2ec",
+                        "inverse-surface": "#33302c",
+                        "error-container": "#ffdad6",
+                        "primary": "#715832",
+                        "surface-dim": "#e0d9d3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "32px",
+                        "stack-sm": "16px",
+                        "stack-md": "32px",
+                        "container-max": "1440px",
+                        "margin-tablet": "40px",
+                        "margin-mobile": "20px",
+                        "stack-lg": "64px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Libre Caslon Text"],
+                        "button": ["Hanken Grotesk"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "display-lg": ["Libre Caslon Text"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "400"}],
+                        "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .gallery-mask {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Top Navigation (Shell Implementation) -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-desktop py-6 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex items-center">
+<img alt="The Urban Nest Logo" class="h-10 md:h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uh-CEYW6MmgJpV9hb4pqgwADkg999flbL2mkRFdnnZNpg1prA1AaE_Exbee1reOh0dbTTX_J-eejvUSIPVAnVIzFDOcYhpsZBM8aPZ5c9otxrxep1JPUQ5PwPUIOI4kG4rXpbUj7hjraHNn96thopEHbjQM5gYqFTxx8fIRSWVsEaAyvZnnKh6Ugzb-kZODiTDtIS-HRFnB9SUyI2Atr1LCT6kNMqXK3WQ_OloL4PA73WeV5fNM1xpTDQ">
+</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Exclusives</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Portfolio</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Journal</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</div>
+<a class="bg-primary text-on-primary px-6 py-2.5 font-button text-button uppercase hover:bg-bronze-dark transition-all active:scale-95" href="https://wa.me/+971553947515">
+            Private Viewing
+        </a>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0 transition-all duration-1000 opacity-100 translate-y-0">
+<img alt="Luxury Architecture" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhh9V-DcVkrW8j69yhuBspMxxRgJihmCIqvvocjTro1y_uayyCZMWBRCH4Ld3Aebhtq0m6spcMn-BiOti_3tXv_BAQTHULFYE9_-GYEK3HSaU5fiHf-J2bwlKRgnyUBC-4N_0ZDRYDYU6uxAWGPcGEYmToelaGhyQPpUIlVnJM5hhqIvpng6jBTM4N0zY9CcELxccOaRIufAWvW5BQi12OryuOKR9WP8XodxUOQwwNKL_0ak9v_i5YJIQ">
+<div class="absolute inset-0 hero-overlay"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl px-margin-mobile transition-all duration-1000 opacity-100 translate-y-0">
+
+<h1 class="font-headline-lg md:font-display-lg text-headline-lg md:text-display-lg text-on-primary mb-stack-sm">
+                We're busy behind the scenes crafting our new website.
+            </h1>
+<div class="space-y-2">
+<p class="font-headline-md text-headline-md text-primary-fixed">Good things take time.</p>
+<p class="font-headline-md text-headline-md text-primary-fixed italic opacity-80">Great things take a little longer.</p>
+</div>
+<p class="mt-stack-md font-label-caps text-label-caps text-on-primary tracking-widest uppercase">Please come back soon!</p>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce transition-all duration-1000 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-on-primary text-4xl">expand_more</span>
+</div>
+</section>
+<!-- Portfolio Glimpse (Bento Grid) -->
+<section class="py-stack-lg px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg transition-all duration-1000 opacity-100 translate-y-0">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase">The Portfolio</span>
+<h2 class="font-headline-lg text-headline-lg mt-2">Curated Living Spaces</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter transition-all duration-1000 opacity-100 translate-y-0">
+<div class="md:col-span-8 group overflow-hidden relative aspect-[16/9]">
+<img alt="Property Detail 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ADBb0uiI44hyn3d_T5jTN2LyT2pOBurq6FXr8G_SD0QA7UEHAuDB61_u8ttl2ja3a9cEtfixsgeeo_fUl2N0YCNi5hyl2v4nvyAt9WUeqDdc3fZig9dKDjV2kYhfGE76Af4dLa0FqwVlTK4KAXcYR4xo3UEOS_i7aiE4Nuv4A1t8N2BjYRfGUTc2gJKIvN3CFVYcSnJMNGdP1fWt9JCrnfpyBm3RWRCNaPkwR_JEiY0X2bGdzigPO1SurGy6xbE">
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-on-primary font-label-caps text-label-caps tracking-widest">MINIMALIST EXTERIORS</p>
+</div>
+</div>
+<div class="md:col-span-4 group overflow-hidden relative aspect-[4/5]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A vertical shot of a high-end luxury villa foyer in Dubai featuring polished marble floors and tall glass doors. The lighting is bright and natural with a minimalist and sophisticated atmosphere. The color palette consists of soft beiges, whites, and metallic bronze accents typical of a boutique real estate brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9u2HQpSwrUjDNxHiCXeGklZfAQxCrFyvw3JVESdz__H4BuL2YlPpTR-o5kzBnzHh9n1PpY69yC__Qu-JtejrP4VgdCTuvQc9p0CQxpgyjnxs_307y6rtK9-S0-BE01oAVHZ3WzhlzNC0m-5ovEJyNdopOujAalFo5aN0m3doPUT_uGPRdjs3CVtT8W2iDQyLpF_TpS6sh7yMbNMlpHIuMvnZZnNvK5vgXy86z4sdcfdFjUFuafVYumHTJXMmF7rw26DGbc9ma4n4">
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-on-primary font-label-caps text-label-caps tracking-widest">BOUTIQUE INTERIORS</p>
+</div>
+</div>
+<div class="md:col-span-4 group overflow-hidden relative aspect-square">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A square architectural photograph of a modern swimming pool at twilight with a focus on geometric lines and tranquil blue water. The surrounding deck is made of light-colored stone and the overall mood is serene and exclusive. The visual style follows a high-end minimalist luxury real estate aesthetic with soft evening light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzBif_XTGwi2YD_JvGXqAMxzrfsu9-su3e_jm9v5YTPEx6tROYObLcbTh238nQ_Aj6WUaijms61OwtHdRkeuRyuu5gQPsLGaqQpiB313P8Qf4CzPcd34nLGx5cOJdUQfG8Ar11cQAZ_vuO6bYaDbGrsJVq6dYk0DG3l3iw5RYFHdrJmQ9x3lYwfyTMd8UApj9JiFRWWH5wsrm4ee3xO582zPO63MJIIWjDQyZT8IQuC3hHvZfN38gHd14yOemSlyv_08FbgL3Mi6w">
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-on-primary font-label-caps text-label-caps tracking-widest">POOLSIDE SERENITY</p>
+</div>
+</div>
+<div class="md:col-span-8 group overflow-hidden relative aspect-[21/9]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide panoramic view of a luxury penthouse terrace in Dubai overlooking a city skyline at dusk. The balcony features high-end outdoor furniture and glass railings. The atmosphere is sophisticated and expensive, using a palette of deep blacks, rich golds, and warm interior lighting. The style is modern minimalist real estate marketing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZRxKyNqrHakU0eL8QxqbNujpcoAdI2ex_OAUjYlBU6lDfiveLXK7w8g8oZTaAnMVbdoXCCDq-SOz8z1lSP6i5VdhOiEfntrWj_wKhsMBkGdqvqk0FjcWOJ5PDHFAhM0UyATjraiJEZgqUoM8yYF3YsL5Y6w1Cj7p4hG9AQOqF9Ls9Wf4qZId2o48YemQVJ5IVfWxzU6ZkA_8VqtaAeXf81jPKhLKA_o1znQL9F8k6dAtNdwAhjb9pYg-otTP89tdq1maF-jg4qGQ">
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-on-primary font-label-caps text-label-caps tracking-widest">SKYLINE VIEWS</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mailing List & Socials -->
+<section class="bg-inverse-surface py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center transition-all duration-1000 opacity-100 translate-y-0">
+<div class="text-on-primary">
+<h2 class="font-headline-lg text-headline-lg mb-stack-sm text-primary-fixed">Join Our Mailing List</h2>
+<p class="font-body-lg text-body-lg text-outline-variant max-w-md">
+                    Be the first to know about exclusive deals, seasonal promotions, and expert real estate tips straight to your inbox.
+                </p>
+<div class="mt-stack-md">
+<h3 class="font-label-caps text-label-caps mb-4 tracking-[0.2em] text-surface-variant uppercase">Follow Us On Socials</h3>
+<div class="flex gap-6">
+<a class="text-on-primary hover:text-primary-fixed transition-colors" href="https://www.instagram.com/theurbannest_realestate/">
+<span class="material-symbols-outlined text-3xl">camera</span>
+</a>
+<a class="text-on-primary hover:text-primary-fixed transition-colors" href="https://www.linkedin.com/company/the-urban-nest-real-estate/">
+<span class="material-symbols-outlined text-3xl">work</span>
+</a>
+<a class="text-on-primary hover:text-primary-fixed transition-colors" href="https://m.youtube.com/@theurbannest-ae">
+<span class="material-symbols-outlined text-3xl">smart_display</span>
+</a>
+<a class="text-on-primary hover:text-primary-fixed transition-colors" href="https://www.facebook.com/theurbannest.uae">
+<span class="material-symbols-outlined text-3xl">social_leaderboard</span>
+</a>
+</div>
+</div>
+</div>
+<div class="bg-surface p-stack-md border border-outline-variant/20 shadow-xl">
+<form class="flex flex-col gap-stack-sm" id="mailing-list">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant mb-2" for="email">Email Address</label>
+<input class="w-full bg-off-white border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-3 font-body-md transition-colors placeholder:text-outline-variant" id="email" placeholder="yourname@example.com" required="" type="email">
+</div>
+<button class="w-full bg-primary text-on-primary py-4 font-button text-button uppercase tracking-widest hover:bg-bronze-dark transition-all" type="submit">
+                        Sign Up
+                    </button>
+<p class="hidden text-primary font-label-caps text-center mt-2" id="success-message">Thank you! You have been added.</p>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer / Contact -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full py-stack-lg px-margin-desktop flex flex-col gap-stack-md">
+<div class="flex flex-col md:flex-row justify-between items-start gap-stack-md border-b border-outline-variant/10 pb-stack-md">
+<div class="max-w-sm">
+
+<h4 class="font-label-caps text-label-caps text-primary-fixed mb-2 uppercase tracking-widest">Address</h4>
+<p class="font-body-md text-body-md text-outline-variant">
+                    I-Rise Tower - Office 11C02 - Hessa St - Al Thanyah First - Barsha Heights - Dubai
+                </p>
+</div>
+<div class="md:text-right">
+<h4 class="font-label-caps text-label-caps text-primary-fixed mb-2 uppercase tracking-widest">Contact Us</h4>
+<a class="block font-body-md text-body-md text-on-primary hover:text-primary-fixed transition-colors" href="mailto:hello@theurbannest.ae">hello@theurbannest.ae</a>
+<p class="font-body-md text-body-md text-on-primary mt-1">
+<span class="hover:text-primary-fixed cursor-pointer transition-colors">04 263 3379</span> | 
+                    <a class="hover:text-primary-fixed transition-colors" href="https://wa.me/+971553947515">+971 55 394 7515</a>
+</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-sm pt-4">
+<p class="font-label-caps text-label-caps text-outline-variant">
+                © 2026 The Urban Nest Boutique Real Estate. All rights reserved.
+            </p>
+<div class="flex gap-stack-sm">
+<a class="font-label-caps text-label-caps text-outline-variant hover:text-surface-bright transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-outline-variant hover:text-surface-bright transition-colors" href="#">Terms of Service</a>
+<a class="font-label-caps text-label-caps text-outline-variant hover:text-surface-bright transition-colors" href="#">Cookie Settings</a>
+<a class="font-label-caps text-label-caps text-outline-variant hover:text-surface-bright transition-colors" href="#">Press Kit</a>
+</div>
+</div>
+</footer>
+<script>
+        // Form micro-interaction
+        const form = document.getElementById('mailing-list');
+        const successMsg = document.getElementById('success-message');
+        
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            const input = form.querySelector('input');
+            
+            btn.innerHTML = 'Sending...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                form.style.opacity = '0';
+                setTimeout(() => {
+                    form.classList.add('hidden');
+                    successMsg.classList.remove('hidden');
+                    successMsg.style.opacity = '1';
+                }, 300);
+            }, 1000);
+        });
+
+        // Simple scroll reveal effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+
+
+</body></html>
